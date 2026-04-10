@@ -1,0 +1,14 @@
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\bin\Debug\net10.0\CalculateDistance.exe
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\bin\Debug\net10.0\CalculateDistance.deps.json
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\bin\Debug\net10.0\CalculateDistance.runtimeconfig.json
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\bin\Debug\net10.0\CalculateDistance.dll
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\bin\Debug\net10.0\CalculateDistance.pdb
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.GeneratedMSBuildEditorConfig.editorconfig
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.AssemblyInfoInputs.cache
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.AssemblyInfo.cs
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.csproj.CoreCompileInputs.cache
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.dll
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\refint\CalculateDistance.dll
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.pdb
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\CalculateDistance.genruntimeconfig.cache
+C:\git\Examples\dddexamplemasstransit\CalculateDistance\CalculateDistance\obj\Debug\net10.0\ref\CalculateDistance.dll
